@@ -3,9 +3,9 @@ import "./global.css";
 import Form from "./components/form";
 function App() {
   return (
-    <div>
+    <main>
       <Form />
-    </div>
+    </main>
   );
 }
 
